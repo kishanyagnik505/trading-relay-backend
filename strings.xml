@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Market Signals Pro AI</string>
+    <string name="channel_signals_name">Trade Signals</string>
+    <string name="channel_signals_desc">BUY, SELL, and entry opportunity notifications</string>
+    <string name="channel_risk_name">Risk &amp; Exit Alerts</string>
+    <string name="channel_risk_desc">Stop Loss, Target, daily risk limit, and emergency stop alerts</string>
+    <string name="channel_broker_name">Broker &amp; Connection</string>
+    <string name="channel_broker_desc">Dhan and Groww connection and session expiry status alerts</string>
+    <string name="disclaimer_short">Trading involves substantial risk of loss. Signals are analytical aids only — no guaranteed returns.</string>
+    <string name="dhan_docs_url">https://dhanhq.co/docs/v2/</string>
+    <string name="groww_docs_url">https://groww.in/trade-api/docs</string>
+</resources>
